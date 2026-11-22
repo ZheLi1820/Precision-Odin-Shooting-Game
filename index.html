@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e4e5e5">
+  <title>Minimal Training Range</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-mode="precision">
+  <main class="range-shell">
+    <header class="masthead"><h1>Minimal Training Range</h1><span class="masthead-line"></span><span class="session-label">A study in control & release</span></header>
+    <section class="range" aria-label="Shooting range">
+      <header class="scoreboard">
+        <div class="mode-heading"><span class="eyebrow">Active session</span><h2 id="mode-name">Precision Mode</h2></div>
+        <div class="stat"><span class="eyebrow">Time in mode</span><span id="timer" class="digits">00:00</span></div>
+        <div class="stat progress-stat"><span class="eyebrow">Targets eliminated</span><span class="digits"><span id="eliminations">0</span><span class="stat-divider"> / </span><span id="goal">10</span></span></div>
+      </header>
+      <div id="arena" class="arena" tabindex="0" aria-label="Precision shooting area. Click to shoot; three seconds between shots.">
+        <div class="room" aria-hidden="true"><div class="ceiling"></div><div class="light light-left"></div><div class="light light-right"></div><div class="back-wall"></div><div class="floor"></div><div class="floor-seam seam-left"></div><div class="floor-seam seam-right"></div></div>
+        <div class="measure measure-left" aria-hidden="true"><span>2.0 m</span><span>1.5 m</span><span>1.0 m</span><span>0.5 m</span></div>
+        <div class="measure measure-right" aria-hidden="true"><span>2.0 m</span><span>1.5 m</span><span>1.0 m</span><span>0.5 m</span></div>
+        <div class="wall-label" aria-hidden="true"><span id="lane-number">01</span><span>TRAINING<br>RANGE</span></div>
+        <div id="target" class="target" aria-hidden="true">
+          <div class="target-shadow"></div><div id="target-plates" class="target-plates"><div class="head-plate"><img src="assets/target-head.png" alt="" draggable="false"></div><div class="body-plate"><img src="assets/target-body.png" alt="" draggable="false"></div></div>
+          <div class="health-track"><div id="health-fill" class="health-fill"></div></div>
+        </div>
+        <div id="effects" class="effects" aria-hidden="true"></div>
+        <div id="crosshair" class="crosshair" aria-hidden="true"><div class="crosshair-art"><img id="crosshair-img" src="assets/precision-crosshair-base.png" alt="" draggable="false"></div><svg class="cooldown-ring" viewBox="0 0 48 48"><circle id="cooldown-arc" cx="24" cy="24" r="21" pathLength="100"></circle></svg><span id="crosshair-time"></span></div>
+        <div id="pause-overlay" class="overlay" hidden><span class="eyebrow">Session paused</span><h3>Take your time.</h3><p>Your target and progress are waiting.</p><button id="resume-button" class="primary-button">Resume session</button></div>
+        <div id="complete-overlay" class="overlay" hidden><span class="eyebrow" id="complete-eyebrow">Session complete</span><h3 id="complete-title">Precision complete.</h3><p id="complete-detail"></p><div id="comparison" class="comparison" hidden></div><div class="completion-actions"><button id="complete-switch" class="primary-button">Enter Odin Mode</button><button id="complete-continue" class="primary-button" hidden>Continue Odin Mode</button></div></div>
+      </div>
+      <footer class="controls"><div class="instruction"><span id="input-label">Click = Shoot</span></div><button id="switch-mode" class="switch-button" disabled>Odin Mode</button></footer>
+    </section>
+    <footer class="session-footer"><button id="restart" class="text-button">Restart both modes</button></footer>
+    <dialog id="restart-dialog"><span class="eyebrow">Start fresh</span><h3>Restart both sessions?</h3><p>This clears both timers, targets and elimination counts, and locks Odin again.</p><div class="dialog-actions"><button id="cancel-restart" class="text-button">Keep playing</button><button id="confirm-restart" class="primary-button">Restart both modes</button></div></dialog>
+  </main>
+</body>
+</html>
+
