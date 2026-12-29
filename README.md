@@ -9,6 +9,8 @@ Miss a shot in **Precision** and you have three seconds to watch the target drif
 
 I designed the two modes around an emotional contrast. I wanted the wait after a miss in Precision to feel frustrating, so that switching to continuous fire in Odin would feel like a release. I kept the target’s movement and health the same in both modes and varied the firing rhythm, damage per hit, and visual feedback.
 
+![Precision cooldown and single shots followed by sustained fire in Odin mode](assets/precision-odin-gameplay.gif)
+
 ## Try both modes
 
 1. In **Precision**, click to fire. Wait for the ring around the crosshair to refill before firing again.
