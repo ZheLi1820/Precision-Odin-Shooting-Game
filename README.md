@@ -1,4 +1,4 @@
-# Minimal Training Range
+# Precision & Odin — Minimal Training Range
 
 **TC5003 · Activity 05 · Individual class exercise**  
 Teachers College, Columbia University
